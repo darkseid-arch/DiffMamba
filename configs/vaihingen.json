@@ -1,0 +1,104 @@
+{
+  "model": {
+    "in_channels": 3,
+    "num_classes": 6,
+    "encoder": "resnet101",
+    "widths": [
+      64,
+      256,
+      512,
+      1024,
+      1024
+    ],
+    "heads": 8,
+    "view_depth": 1,
+    "views": 4,
+    "token_grid": 16,
+    "alignment_grid": 16,
+    "state_dim": 16,
+    "eca_kernel": 5,
+    "backend": "torch",
+    "freeze_bn": true,
+    "imagenet_normalize": true
+  },
+  "data": {
+    "num_classes": 6,
+    "class_names": [
+      "impervious",
+      "building",
+      "low_vegetation",
+      "tree",
+      "car",
+      "clutter"
+    ],
+    "palette": [
+      [
+        255,
+        255,
+        255
+      ],
+      [
+        0,
+        0,
+        255
+      ],
+      [
+        0,
+        255,
+        255
+      ],
+      [
+        0,
+        255,
+        0
+      ],
+      [
+        255,
+        255,
+        0
+      ],
+      [
+        255,
+        0,
+        0
+      ]
+    ],
+    "train": "../data/vaihingen/manifests/train.json",
+    "val": "../data/vaihingen/manifests/val.json",
+    "test": "../data/vaihingen/manifests/test.json",
+    "label_mode": "isprs",
+    "ignore_index": 255,
+    "channels": [
+      0,
+      1,
+      2
+    ],
+    "image_scale": 255,
+    "crop_size": 256,
+    "patches_per_scene": 100,
+    "color_jitter": 0.2,
+    "rotate90": false
+  },
+  "training": {
+    "output": "../artifacts/vaihingen",
+    "pretrained": null,
+    "epochs": 1000,
+    "batch_size": 8,
+    "workers": 4,
+    "lr": 0.001,
+    "momentum": 0.9,
+    "weight_decay": 0.001,
+    "poly_power": 0.9,
+    "seed": 42,
+    "precision": "fp32",
+    "alpha": 0.25,
+    "ohem_ratio": 0.25,
+    "ohem_threshold": 0.7,
+    "clip_grad": 1.0
+  },
+  "validation": {
+    "size": 256,
+    "mode": "tile",
+    "overlap": 64
+  }
+}

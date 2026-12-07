@@ -1,0 +1,158 @@
+{
+  "model": {
+    "in_channels": 3,
+    "num_classes": 15,
+    "encoder": "resnet101",
+    "widths": [
+      64,
+      256,
+      512,
+      1024,
+      1024
+    ],
+    "heads": 8,
+    "view_depth": 1,
+    "views": 4,
+    "token_grid": 16,
+    "alignment_grid": 16,
+    "state_dim": 16,
+    "eca_kernel": 5,
+    "backend": "torch",
+    "freeze_bn": true,
+    "imagenet_normalize": true
+  },
+  "data": {
+    "num_classes": 15,
+    "class_names": [
+      "industrial_land",
+      "urban_residential",
+      "rural_residential",
+      "traffic_land",
+      "paddy_field",
+      "irrigated_land",
+      "dry_cropland",
+      "garden_plot",
+      "arbor_woodland",
+      "shrub_land",
+      "natural_grassland",
+      "artificial_grassland",
+      "river",
+      "lake",
+      "pond"
+    ],
+    "palette": [
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        255,
+        0,
+        0
+      ],
+      [
+        255,
+        150,
+        150
+      ],
+      [
+        255,
+        255,
+        0
+      ],
+      [
+        0,
+        200,
+        0
+      ],
+      [
+        150,
+        250,
+        0
+      ],
+      [
+        150,
+        200,
+        150
+      ],
+      [
+        200,
+        0,
+        200
+      ],
+      [
+        0,
+        150,
+        0
+      ],
+      [
+        0,
+        200,
+        250
+      ],
+      [
+        200,
+        200,
+        0
+      ],
+      [
+        200,
+        200,
+        200
+      ],
+      [
+        0,
+        0,
+        255
+      ],
+      [
+        0,
+        150,
+        255
+      ],
+      [
+        0,
+        255,
+        255
+      ]
+    ],
+    "train": "../data/gid15/manifests/train.json",
+    "val": "../data/gid15/manifests/val.json",
+    "test": "../data/gid15/manifests/test.json",
+    "label_mode": "gid15",
+    "ignore_index": 255,
+    "channels": [
+      0,
+      1,
+      2
+    ],
+    "image_scale": 255,
+    "crop_size": 256,
+    "patches_per_scene": 100,
+    "color_jitter": 0.2,
+    "rotate90": false
+  },
+  "training": {
+    "output": "../artifacts/gid15",
+    "pretrained": null,
+    "epochs": 1000,
+    "batch_size": 8,
+    "workers": 4,
+    "lr": 0.001,
+    "momentum": 0.9,
+    "weight_decay": 0.001,
+    "poly_power": 0.9,
+    "seed": 42,
+    "precision": "fp32",
+    "alpha": 0.25,
+    "ohem_ratio": 0.25,
+    "ohem_threshold": 0.7,
+    "clip_grad": 1.0
+  },
+  "validation": {
+    "size": 256,
+    "mode": "tile",
+    "overlap": 64
+  }
+}
