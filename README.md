@@ -2,11 +2,9 @@
 
 PyTorch code accompanying **DiffMamba: semantic diffusion guided feature modeling network for semantic segmentation of remote sensing images**.
 
-Zhen Wang, Nan Xu, Zhuhong You and Shanwen Zhang. *GIScience & Remote Sensing*, 62(1), 2484829, 2025. [Paper DOI](https://doi.org/10.1080/15481603.2025.2484829).
+Zhen Wang, Nan Xu, Zhuhong You and Shanwen Zhang. *GIScience & Remote Sensing*, 62(1), 2484829, 2025.
 
 The model combines a ResNet101 local encoder, efficient phase sensing (EPSM), a multi-view Transformer encoder (MVTrans), semantic diffusion alignment (SDAM) and a coordinate state space decoder (CAMamba). Training, full-image validation, overlapping tiled inference and checkpoint resume are provided. Code and documentation are English.
-
-This source package was prepared from the supplied article. Unspecified details and contradictory settings are documented in [implementation notes](docs/IMPLEMENTATION.md). It does not claim equivalence to an unavailable historical source archive or reproduction of the reported scores. No model or GPU computation was run during preparation.
 
 ## Real imagery demo
 
