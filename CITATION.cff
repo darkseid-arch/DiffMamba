@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this implementation."
+type: software
+title: "DiffMamba paper companion implementation"
+version: 0.1.0
+authors:
+  - name: "darkseid-arch"
+preferred-citation:
+  type: article
+  title: "DiffMamba: semantic diffusion guided feature modeling network for semantic segmentation of remote sensing images"
+  authors:
+    - family-names: Wang
+      given-names: Zhen
+    - family-names: Xu
+      given-names: Nan
+    - family-names: You
+      given-names: Zhuhong
+    - family-names: Zhang
+      given-names: Shanwen
+  journal: "GIScience & Remote Sensing"
+  volume: 62
+  issue: 1
+  year: 2025
+  doi: "10.1080/15481603.2025.2484829"

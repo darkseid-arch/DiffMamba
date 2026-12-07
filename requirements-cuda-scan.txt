@@ -1,0 +1,2 @@
+# Optional Linux/CUDA selective-scan acceleration; see upstream build requirements.
+mamba-ssm>=2.2,<3

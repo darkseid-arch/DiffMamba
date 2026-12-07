@@ -1,0 +1,32 @@
+{
+  "repository": "DiffMamba",
+  "default_device": "cuda:0",
+  "precision_default": "fp32",
+  "batch": 2,
+  "size": 256,
+  "status": "Static preparation only; no local model or GPU execution.",
+  "commands": {
+    "train": [
+      "run.py",
+      "train",
+      "--config",
+      "{root}/gpu_config.json"
+    ],
+    "validate": [
+      "run.py",
+      "evaluate",
+      "--size",
+      "256",
+      "--overlap",
+      "64"
+    ],
+    "predict": [
+      "run.py",
+      "predict",
+      "--size",
+      "256",
+      "--overlap",
+      "64"
+    ]
+  }
+}

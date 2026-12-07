@@ -1,0 +1,7 @@
+# Third-party components and data
+
+PyTorch, torchvision, NumPy, Pillow and tifffile are external dependencies under their own licenses. ResNet101 is instantiated through torchvision without bundled weights. Optional `mamba-ssm` provides only accelerated selective scan; the full upstream model is not copied into this repository. The torch recurrence implementation is provided in source. No compiled extension, original dataset archive, pretrained checkpoint, source PDF, local runtime or credentials are bundled.
+
+The article is Wang et al. (2025), *DiffMamba: semantic diffusion guided feature modeling network for semantic segmentation of remote sensing images*, [DOI 10.1080/15481603.2025.2484829](https://doi.org/10.1080/15481603.2025.2484829). The publication states Creative Commons Attribution-NonCommercial 4.0. The two image/reference pairs extracted from its Figure 8 retain that license and are credited in [image attribution](assets/real_imagery/README.md). The MIT code license does not override the figure panels' non-commercial condition. Original ISPRS/GID dataset agreements remain separate. Do not treat figure panels as raw benchmark labels.
+
+API references: [torchvision ResNet101](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet101.html), [upstream selective scan](https://github.com/state-spaces/mamba/blob/main/mamba_ssm/ops/selective_scan_interface.py), [PyTorch version pairs](https://docs.pytorch.org/get-started/previous-versions/).
